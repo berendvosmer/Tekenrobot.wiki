@@ -10,4 +10,4 @@ The project gratefully uses code and parts created by others:
 * Snap4Arduino
 * Adafruit motor shield v1
 
-Feel free to ask me any questions related to this project via the comments.
+Feel free to ask me any questions related to this project via berend(at)vosmer.net.
