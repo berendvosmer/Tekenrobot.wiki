@@ -24,7 +24,7 @@ Geen paniek, het betekent alleen maar dat we nog een plug-in moeten installeren 
 Klik op help in de foutmelding en klik dan in het volgende scherm op "Install Plug-In":
 ![Reinstall Plug-in](https://github.com/berendvosmer/Tekenrobot/raw/master/Documentation/Images/Arduino%20Create/Reinstall%20Plug-in.png)
 
-
+Als alles geïnstalleerd is, kun je terug naar [https://create.arduino.cc/editor/](https://create.arduino.cc/editor/). Selecteer nu in het veld bovenin het venster "Arduino/Genuino Uno" en de beschikbare poort.
 
 # Stel de seriële poort en het boardtype in
 # Compileer en upload de code
