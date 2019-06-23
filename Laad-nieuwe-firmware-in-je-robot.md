@@ -31,6 +31,6 @@ Als alles geïnstalleerd is, kun je terug naar [https://create.arduino.cc/editor
 Klik nu op [Tekenrobot firmware](https://create.arduino.cc/editor/berendvosmer/a71ff943-555a-47b2-a199-98459cbf5c59/preview) en klik op "Add to my Sketchbook".
 
 Klik op de knop met het pijltje naar rechts (upload and save) links boven in het venster. Wacht totdat het proces is voltooid en de melding "Success: Saved on your online Sketchbook and done uploading TekenRobotFirmata_copy".
-
+![Succes](https://github.com/berendvosmer/Tekenrobot/raw/master/Documentation/Images/Arduino%20Create/Succes.png)
 # Assembleer de robot in omgekeerde volgorde
 Assembleer de robot in de omgekeerde volgorde. Vergeet niet de Bluetooth module weer goed aan te sluiten!
