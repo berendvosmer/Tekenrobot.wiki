@@ -26,6 +26,6 @@ Klik op help in de foutmelding en klik dan in het volgende scherm op "Install Pl
 
 Als alles geïnstalleerd is, kun je terug naar [https://create.arduino.cc/editor/](https://create.arduino.cc/editor/). Selecteer nu in het veld bovenin het venster "Arduino/Genuino Uno" en de beschikbare poort.
 
-# Stel de seriële poort en het boardtype in
+Klik nu op [Tekenrobot firmware](https://create.arduino.cc/editor/berendvosmer/a71ff943-555a-47b2-a199-98459cbf5c59/preview)
 # Compileer en upload de code
 # Assembleer de robot in omgekeerde volgorde
