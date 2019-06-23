@@ -10,7 +10,7 @@ The project gratefully uses code and parts created by others:
 * Snap4Arduino
 * Adafruit motor shield v1
 
-### A note on cheap parts from China:
+A note on cheap parts from China:`<br>`
 Included in this repository you will find the Bill of Materials. For the workshop I gave, I ordered cloned parts mostly on AliExpress to keep the cost down. They are mostly good quality for a low price. However, open-source cannot survive if we don't support it's creators. If you can afford it, do buy your parts from original creators once in a while. Keep open-source sustainable!
 
 Feel free to ask me any questions related to this project via berend(at)vosmer.net.
