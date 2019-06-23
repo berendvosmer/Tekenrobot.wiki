@@ -52,3 +52,23 @@ Ga naar [https://snap.berkeley.edu/](https://snap.berkeley.edu/) en klik op “R
 Snap is afgeleid van de programmeertaal Scratch, dus als je wel eens hebt geprogrammeerd met Scratch dan komt Snap je ook bekend voor.
 
 Als je wilt kun je de taal aanpassen door op het "tandwiel"-icoontje te klikken en dan “Language …” te kiezen. Klik dan op Nederlands en je kunt in het Nederlands aan de slag.
+
+### Het installeren van de Snap4Arduino software
+Wij gebruiken voor onze robot een variant van Snap, namelijk Snap4Arduino, waarmee we de robot kunnen aansturen. Snap4Arduino kun je downloaden op [https://snap4arduino.rocks](https://snap4arduino.rocks).
+
+Volg de instructies op de website om de software te downloaden en installeren. Start Snap4Arduino op.
+
+De blokken die we gebruiken om met de robot te tekenen moeten we via een apart bestand importeren.
+
+Download [Tekenrobot blokken](https://github.com/berendvosmer/Tekenrobot/raw/master/Snap4Arduino/Tekenrobot%20blokken.xml).
+
+Als het goed is, staat nu een bestand “Tekenrobot blokken.xml” in je Downloads folder.
+
+Dit bestand importeer je in Snap4Arduino via het "blanco pagina"-icoon en "Import ...".
+
+### Verbinding maken met je robot
+Om verbinding te maken met je robot gaat in 3 stappen:
+1. Je robot als bluetooth apparaat toevoegen
+2. Checken welke poort je robot heeft
+3. Poort invullen in Snap4Arduino
+
