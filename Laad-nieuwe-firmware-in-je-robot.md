@@ -14,7 +14,15 @@
 # Verbind de Arduino via USB met je Computer
 ![Plug in USB cable](https://github.com/berendvosmer/Tekenrobot/raw/master/Documentation/Images/Plug%20in%20USB%20cable.jpg)
 
-# Ga naar [https://create.arduino.cc](https://create.arduino.cc) en klik op "Arduino Web Editor". Maak dan een account aan en volg de instructies.
+# Ga naar [https://create.arduino.cc](https://create.arduino.cc) en maak dan een account aan en volg de instructies. Wanneer je dat hebt gedaan klik op "Arduino Web Editor". Je ziet dan het volgende scherm:
+![Arduino Web Editor](https://github.com/berendvosmer/Tekenrobot/raw/master/Documentation/Images/Arduino%20Create/Arduino%20Web%20Editor.png)
+
+Als je midden boven in het venster klikt op "Arduino/Genuino UNO", dan zul je de volgende foutmelding zien:
+![Arduino Web Editor Error](https://github.com/berendvosmer/Tekenrobot/raw/master/Documentation/Images/Arduino%20Create/Arduino%20Web%20Editor%20Error.png)
+
+Geen paniek, het betekent alleen maar dat we nog een plug-in moeten installeren om met het Arduino Board te kunnen communiceren.
+Klik op help in de foutmelding en klik dan in het volgende scherm op "Install Plug-In":
+![Reinstall Plug-in](https://github.com/berendvosmer/Tekenrobot/raw/master/Documentation/Images/Arduino%20Create/Reinstall%20Plug-in.png)
 
 
 
