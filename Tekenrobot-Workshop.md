@@ -72,3 +72,4 @@ Om verbinding te maken met je robot gaat in 3 stappen:
 2. Checken welke poort je robot heeft
 3. Poort invullen in Snap4Arduino
 
+
