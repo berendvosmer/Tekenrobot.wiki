@@ -1,4 +1,4 @@
-#Droogzwemmen
+### Droogzwemmen
 Eerst gaan we met standaard Snap! spelen om een idee te krijgen wat we allemaal met de robot kunnen laten tekenen. Standaard Snap! kun je gewoon online gebruiken. Je hoeft daarvoor niets te installeren op je computer. 
 
 Ga naar [https://snap.berkeley.edu/](https://snap.berkeley.edu/) en klik op “Run Snap! Now”. Je komt nu in Snap!.
