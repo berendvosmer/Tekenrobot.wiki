@@ -53,6 +53,17 @@ Snap is afgeleid van de programmeertaal Scratch, dus als je wel eens hebt geprog
 
 Als je wilt kun je de taal aanpassen door op het "tandwiel"-icoontje te klikken en dan “Language …” te kiezen. Klik dan op Nederlands en je kunt in het Nederlands aan de slag.
 
+
+
+### Verbinding maken met je robot
+Zet je robot aan. We gaan nu naar de instellingen voor Bluetooth. 
+
+**Apple Mac:**
+Open _Instellingen → Bluetooth-voorkeuren_:
+![Bluetooth prefs](https://github.com/berendvosmer/Tekenrobot/raw/master/Documentation/Images/Snap4Arduino/Bluetooth%20prefs.png)
+
+Zoek je robot op en klik op verbinden. Het standaard wachtwoord is 1234. Voer het wachtwoord in en controleer dat het apparaat verbonden is.
+
 ### Het installeren van de Snap4Arduino software
 Wij gebruiken voor onze robot een variant van Snap, namelijk Snap4Arduino, waarmee we de robot kunnen aansturen. Snap4Arduino kun je downloaden op [https://snap4arduino.rocks](https://snap4arduino.rocks).
 
@@ -66,10 +77,8 @@ Als het goed is, staat nu een bestand “Tekenrobot blokken.xml” in je Downloa
 
 Dit bestand importeer je in Snap4Arduino via het "blanco pagina"-icoon en "Import ...".
 
-### Verbinding maken met je robot
-Om verbinding te maken met je robot gaat in 3 stappen:
-1. Je robot als bluetooth apparaat toevoegen
-2. Checken welke poort je robot heeft
-3. Poort invullen in Snap4Arduino
+Selecteer links bovenin het venster van Snap4Arduino de turquoise knop "Arduino". Je ziet nu de blokken voor Tekenrobot.
+![Snap4Arduino met Tekenrobot blokken](https://github.com/berendvosmer/Tekenrobot/raw/master/Documentation/Images/Snap4Arduino/Snap4Arduino.png)
 
-
+Klik nu op verbinding maken en selecteer de poort die begint met "/dev/cu.":
+![Selecteer Arduino poort](https://github.com/berendvosmer/Tekenrobot/raw/master/Documentation/Images/Snap4Arduino/select%20port.png)
