@@ -16,4 +16,4 @@ Included in this repository you will find the Bill of Materials. For the worksho
 
 Feel free to ask me any questions related to this project via berend(at)vosmer.net.
 
-PS: Some of the documentation on this repository is still in Dutch. Apologies to al non-Dutch speaking visitors. Please let me know when you need a translation.
+PS: This project is a Work in Progress. Some of the documentation on this repository is in Dutch. Please let me know when you need a translation.
